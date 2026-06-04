@@ -7,7 +7,7 @@ var ErrSumNotSupported = errors.New("no such hash registered")
 
 // ErrLenTooLarge is returned when the hash function cannot produce the requested number of bytes
 var ErrLenTooLarge = errors.New("requested length was too large for digest")
-
+ 
 // constants
 const (
 	IDENTITY      = 0x00

@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"hash"
 )
-
+ 
 // registry is a simple map which maps a multihash indicator number
 // to a function : (size:int) -> ((hasher:hash.Hash), (bool:success))
 // The function may error (i.e., return (nil, false)) to signify that the hasher can't return that many bytes.

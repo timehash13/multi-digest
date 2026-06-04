@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"crypto/sha256"
 	"hash"
-)
+) 
 
 type identityMultihash struct {
 	bytes.Buffer
