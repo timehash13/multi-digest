@@ -8,7 +8,7 @@
 [![Travis CI](https://img.shields.io/travis/multiformats/go-multihash.svg?style=flat-square&branch=master)](https://travis-ci.org/multiformats/go-multihash)
 [![codecov.io](https://img.shields.io/codecov/c/github/multiformats/go-multihash.svg?style=flat-square&branch=master)](https://codecov.io/github/multiformats/go-multihash?branch=master)
 
-> [multihash](https://github.com/multiformats/multihash) implementation in Go
+> [multihash](https://github.com/multiformats/multihash) implementation in Go 
 
 ## Table of Contents
 
